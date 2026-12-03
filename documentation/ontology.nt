@@ -1,9 +1,9 @@
 <https://edint.es/def/infraestructura> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://edint.es/def/infraestructura> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/infraestructura/0.2.1> .
+<https://edint.es/def/infraestructura> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/infraestructura/0.2.2> .
 <https://edint.es/def/infraestructura> <http://purl.org/dc/terms/abstract> "El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de las entidades y datos principales de la infraestructura de un municipio que pueden incluir tanto centros educativos, centros culturales y sociales, centros de salud así como todo los aparcamientos dentro y fuera de la vía pública. Su alcance se limita a los datos que pueden ser utilizados con los propósitos de mantener y acceder al inventario de los equipamientos municipales y conocer su consumo de recursos (electricidad, agua, etc.), de gestionar el mantenimiento urbano, el de la gestión de la movilidad (accesos a las instalaciones municipales y accesos de vehículos a los aparcamientos), que son parte de las funciones habituales de las entidades locales."@es .
 <https://edint.es/def/infraestructura> <http://purl.org/dc/terms/abstract> "The purpose of this ontology is to provide a common vocabulary for representing the main entities and data of a municipality's infrastructure. This data includes educational centers, cultural and social centers, sports centers, and health centers, as well as on- and off-street parking. Its scope is limited to data that can be used to maintain and access the inventory of municipal facilities and to track their resource consumption (electricity, water, etc.) and to manage mobility (pedestrian access to municipal facilities and vehicle access to parking areas), which are part of the routine functions of local authorities."@en .
-<https://edint.es/def/infraestructura> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Infrastructure Ontology. EDINT. Revision: v0.2.1."@en .
-<https://edint.es/def/infraestructura> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Infraestructura. EDINT. Revisión: v0.2.1."@es .
+<https://edint.es/def/infraestructura> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Infrastructure Ontology. EDINT. Revision: v0.2.2."@en .
+<https://edint.es/def/infraestructura> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Infraestructura. EDINT. Revisión: v0.2.2."@es .
 <https://edint.es/def/infraestructura> <http://purl.org/dc/terms/created> "2026-01-30"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/infraestructura> <http://purl.org/dc/terms/creator> _:genid1 .
 _:genid1 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
@@ -22,9 +22,9 @@ _:genid5 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 _:genid5 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" .
 <https://edint.es/def/infraestructura> <http://purl.org/dc/terms/description> "La ontología de infraestructura describe todos los conceptos relacionados con las instalaciones públicas y privadas de un municipio.  Estas incluyen aparcamientos dentro y fuera de la vía pública, bibliotecas, centros de salud, centros sociales, juzgados, comisarías, centros educativos, entre otros."@es .
 <https://edint.es/def/infraestructura> <http://purl.org/dc/terms/description> "The infrastructure ontology describes all concepts related to a municipality's public and private facilities. These include on-street and off-street parking, libraries, health centers, community centers, courthouses, police stations, educational centers, among others."@en .
-<https://edint.es/def/infraestructura> <http://purl.org/dc/terms/issued> "2026-09-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/infraestructura> <http://purl.org/dc/terms/issued> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/infraestructura> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> .
-<https://edint.es/def/infraestructura> <http://purl.org/dc/terms/modified> "2026-09-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/infraestructura> <http://purl.org/dc/terms/modified> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/infraestructura> <http://purl.org/dc/terms/publisher> _:genid6 .
 _:genid6 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "FEMP" .
@@ -35,8 +35,8 @@ _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/infraestructura> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://edint.es/def/infraestructura#" .
 <https://edint.es/def/infraestructura> <http://www.w3.org/2000/01/rdf-schema#label> "Infraestructura"@es .
 <https://edint.es/def/infraestructura> <http://www.w3.org/2000/01/rdf-schema#label> "Infrastructure"@en .
-<https://edint.es/def/infraestructura> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura/releases/tag/v0.2> .
-<https://edint.es/def/infraestructura> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.1" .
+<https://edint.es/def/infraestructura> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura/releases/tag/v0.2.1> .
+<https://edint.es/def/infraestructura> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.2" .
 <https://edint.es/def/infraestructura> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura> .
 <https://edint.es/def/infraestructura> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
 <https://edint.es/def/infraestructura> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .
