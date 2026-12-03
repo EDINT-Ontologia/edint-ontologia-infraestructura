@@ -14,7 +14,7 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
-@prefix schema1: <http://schema.org/> .
+@prefix schema1: <https://schema.org/> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix sosa: <http://www.w3.org/ns/sosa/> .
@@ -901,7 +901,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
     rdfs:label "address"@en,
         "dirección"@en,
         "Dirección física de la entidad,"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:class esdir:DireccionPostal ;
     sh:description "Dirección física de la entidad,"@es ;
     sh:name "address"@en,
@@ -962,7 +962,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
         "start date"@en,
         "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es,
         "fecha de inicio"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:datatype xsd:dateTime ;
     sh:description "The start date and time of the item (in ISO 8601 date format)."@en,
         "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es ;
@@ -977,7 +977,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
         "end date"@en,
         "La fecha y hora de finalización del elemento (en formato de fecha ISO 8601)."@es,
         "fecha de finalización"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:datatype xsd:dateTime ;
     sh:description "The end date and time of the item (in ISO 8601 date format)."@en,
         "end date"@en,
@@ -1430,7 +1430,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
         "opening hours"@en,
         "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es,
         "horario de apertura"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:datatype xsd:string ;
     sh:description "The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas ',' separating each day. Day or time ranges are specified using a hyphen '-'."@en,
         "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es ;

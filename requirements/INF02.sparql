@@ -2,7 +2,7 @@
 #INF02: ¿Cuál es la dirección postal exacta (calle, portal) de un equipamiento específico?
 
 PREFIX edintinf: <https://edint.es/def/infraestructura#>
-PREFIX schema:   <http://schema.org/>
+PREFIX schema:   <https://schema.org/>
 PREFIX esdir:    <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#>
 PREFIX escjr:    <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#>
 PREFIX rdfs:     <http://www.w3.org/2000/01/rdf-schema#>

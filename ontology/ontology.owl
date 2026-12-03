@@ -270,15 +270,15 @@
     
 
 
-    <!-- http://schema.org/domainIncludes -->
+    <!-- https://schema.org/domainIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/domainIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/domainIncludes"/>
     
 
 
-    <!-- http://schema.org/rangeIncludes -->
+    <!-- https://schema.org/rangeIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/rangeIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/rangeIncludes"/>
     
 
 
@@ -371,21 +371,21 @@
     
 
 
-    <!-- http://schema.org/address -->
+    <!-- https://schema.org/address -->
 
-    <owl:ObjectProperty rdf:about="http://schema.org/address">
+    <owl:ObjectProperty rdf:about="https://schema.org/address">
         <rdfs:range rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal"/>
         <rdfs:comment xml:lang="es">Dirección física de la entidad,</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://schema.org"/>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org"/>
         <rdfs:label xml:lang="en">address</rdfs:label>
         <rdfs:label xml:lang="en">dirección</rdfs:label>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://schema.org/manufacturer -->
+    <!-- https://schema.org/manufacturer -->
 
-    <owl:ObjectProperty rdf:about="http://schema.org/manufacturer">
+    <owl:ObjectProperty rdf:about="https://schema.org/manufacturer">
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
@@ -398,7 +398,7 @@
         <rdfs:range rdf:resource="https://schema.org/Organization"/>
         <rdfs:comment xml:lang="es">El fabricante del producto.</rdfs:comment>
         <rdfs:comment xml:lang="en">The manufacturer of the product.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://schema.org/"/>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
         <rdfs:label xml:lang="es">fabricante</rdfs:label>
         <rdfs:label xml:lang="en">manufacturer</rdfs:label>
     </owl:ObjectProperty>
@@ -1029,42 +1029,42 @@
     
 
 
-    <!-- http://schema.org/endDate -->
+    <!-- https://schema.org/endDate -->
 
-    <owl:DatatypeProperty rdf:about="http://schema.org/endDate">
+    <owl:DatatypeProperty rdf:about="https://schema.org/endDate">
         <rdfs:domain rdf:resource="https://edint.es/def/trafico#Incident"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="es">La fecha y hora de finalización del elemento (en formato de fecha ISO 8601).</rdfs:comment>
         <rdfs:comment xml:lang="en">The end date and time of the item (in ISO 8601 date format).</rdfs:comment>
         <rdfs:comment xml:lang="en">end date</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://schema.org"/>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org"/>
         <rdfs:label xml:lang="es">fecha de finalización</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
-    <!-- http://schema.org/openingHours -->
+    <!-- https://schema.org/openingHours -->
 
-    <owl:DatatypeProperty rdf:about="http://schema.org/openingHours">
+    <owl:DatatypeProperty rdf:about="https://schema.org/openingHours">
         <rdfs:domain rdf:resource="https://edint.es/def/infraestructura#Facility"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="es">Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (&quot;,&quot;). Los rangos de días u horas se especifican con un guion (-).</rdfs:comment>
         <rdfs:comment xml:lang="en">The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas &apos;,&apos; separating each day. Day or time ranges are specified using a hyphen &apos;-&apos;.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://schema.org"/>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org"/>
         <rdfs:label xml:lang="es">horario de apertura</rdfs:label>
         <rdfs:label xml:lang="en">opening hours</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
-    <!-- http://schema.org/startDate -->
+    <!-- https://schema.org/startDate -->
 
-    <owl:DatatypeProperty rdf:about="http://schema.org/startDate">
+    <owl:DatatypeProperty rdf:about="https://schema.org/startDate">
         <rdfs:domain rdf:resource="https://edint.es/def/trafico#Incident"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="es">La fecha y hora de inicio del elemento (en formato de fecha ISO 8601).</rdfs:comment>
         <rdfs:comment xml:lang="en">The start date and time of the item (in ISO 8601 date format).</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://schema.org"/>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org"/>
         <rdfs:label xml:lang="es">fecha de inicio</rdfs:label>
         <rdfs:label xml:lang="en">start date</rdfs:label>
     </owl:DatatypeProperty>
