@@ -1743,7 +1743,7 @@
     "@value" : "Infrastructure"
   } ],
   "http://www.w3.org/2002/07/owl#priorVersion" : [ {
-    "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura/releases/tag/v0.2.0"
+    "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura/releases/tag/v0.2"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
     "@id" : "https://edint.es/def/infraestructura/0.2.1"

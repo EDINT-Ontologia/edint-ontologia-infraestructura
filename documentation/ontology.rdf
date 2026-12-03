@@ -39,7 +39,7 @@
         <vann:preferredNamespaceUri>https://edint.es/def/infraestructura#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="es">Infraestructura</rdfs:label>
         <rdfs:label xml:lang="en">Infrastructure</rdfs:label>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura/releases/tag/v0.2.0"/>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura/releases/tag/v0.2"/>
         <owl:versionInfo>0.2.1</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>

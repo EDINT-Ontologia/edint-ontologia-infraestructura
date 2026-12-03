@@ -30,7 +30,7 @@
                                         <http://purl.org/vocab/vann/preferredNamespaceUri> "https://edint.es/def/infraestructura#" ;
                                         rdfs:label "Infraestructura"@es ,
                                                    "Infrastructure"@en ;
-                                        owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura/releases/tag/v0.2.0> ;
+                                        owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura/releases/tag/v0.2> ;
                                         owl:versionInfo "0.2.1" ;
                                         <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-infraestructura> ;
                                         <https://schema.org/creativeWorkStatus> "Ontology Specification"@en ;
